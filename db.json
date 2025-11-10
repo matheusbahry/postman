@@ -1,0 +1,30 @@
+{
+  "vendedor": [
+    {
+      "id": 1,
+      "nome": "Thor",
+      "sobrenome": "Odinson",
+      "idade": 1000
+    },
+    {
+      "id": 2,
+      "nome": "Loki",
+      "sobrenome": "Odinson",
+      "idade": 12000
+    },
+    {
+      "id": 3,
+      "nome": "Baldur",
+      "sobrenome": "Odinson",
+      "idade": 700
+    },
+    {
+      "id": 4,
+      "nome": "Frey",
+      "sobrenome": "Njordson",
+      "idade": 6000
+    }
+  ]
+}
+
+
